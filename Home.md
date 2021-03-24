@@ -4,4 +4,4 @@ Some text
 
 *   [ ] One
 *   [ ] Two
-*   [ ] Three
+*   [x] Three
